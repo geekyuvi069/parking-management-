@@ -4,7 +4,7 @@ A modern, responsive web application for finding, booking, and managing parking 
 
 ## Features
 
-### 🚗 Core Features
+### 🚗 Core 
 - **Real-time Parking Search** - Find available parking spots near you
 - **Interactive Maps** - Google Maps integration with live availability markers
 - **Smart Booking System** - Multi-step booking flow with vehicle selection
@@ -207,3 +207,4 @@ This project is licensed under the MIT License.
 ## Support
 
 For support and questions, please contact the development team or create an issue in the repository.
+
